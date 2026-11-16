@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 9 - HTML Form Dasar</title>
+</head>
+
+<body>
+
+    <h1>Form Pendaftaran Karyawan</h1>
+
+    <form action="/register" method="POST">
+
+        <label for="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama"
+            placeholder="Masukkan nama lengkap Anda">
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"
+            placeholder="Masukkan email Anda">
+        <br><br>
+
+        <label for="nomor">Nomor HP:</label><br>
+        <input type="tel" id="nomor" name="nomor"
+            placeholder="Masukkan nomor HP Anda">
+        <br><br>
+
+        <label for="alamat">Alamat:</label><br>
+        <textarea id="alamat" name="alamat"
+            placeholder="Masukkan alamat Anda"></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
