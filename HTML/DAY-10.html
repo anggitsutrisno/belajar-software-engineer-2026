@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 10 Input Types & Label</title>
+</head>
+
+<body>
+    <h1>FORM DATA PRIBADI</h1>
+    <form action="/register" method="post" enctype="multipart/form-data">
+        <h2>Data pribadi</h2>
+        <label for="nama">Nama Lengkap</label><br>
+        <input type="text" placeholder="Isi Nama Anda" name="nama" id="nama" required maxlength="15"><br>
+        <label for="email">Email</label><br>
+        <input type="email" name="email" id="email" placeholder="Isi Email Anda" required><br>
+        <label for="password">Password</label><br>
+        <input type="password" name="password" id="password" placeholder="isi Password Anda" required><br>
+        <label for="umur">Umur Anda</label><br>
+        <input type="number" name="umur" id="umur" placeholder="Isi Umur Anda" required min="18"><br>
+        <label for="tgl_lahir">Tanggal Lahir</label><br>
+        <input type="date" name="tgl_lahir" id="tgl_lahir" required><br>
+        <label for="no_hp">Nomor HandPhone Anda</label><br>
+        <input type="tel" name="no_hp" id="no_hp" placeholder="Isi Nomor Telpon Anda" minlength="10" maxlength="15"><br>
+        <label for="kelamin">Jenis Kelamin</label><br>
+        <input type="radio" name="Kelamin" id="laki-laki" value="laki`"><label for="laki-laki">Laki-laki</label>
+        <input type="radio" name="Kelamin" id="Perempuan" value="Perempuan"><label for="Perempuan">Perempuan</label>
+        <H2>KEAHLIAN</H2>
+        <input type="checkbox" name="keahlian" id="html" value="html"><label for="html">HTML</label>
+        <input type="checkbox" name="keahlian" id="css" value="css"><label for="css">CSS</label>
+        <input type="checkbox" name="keahlian" id="javascript" value="javascript"><label
+            for="javascript">JAVASCRIPT</label>
+        <input type="checkbox" name="keahlian" id="python" value="python"><label for="python">PYTHON</label>
+        <br><br>
+        <label for="input_dokumen"> <b> Input Dokumen</b></label>
+        <input type="file" name="input_dokumen" id="input_dokumen"><br><br>
+        <button type="submit">DAFTAR</button>
+    </form>
+</body>
+
+</html>
