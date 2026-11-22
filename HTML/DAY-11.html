@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 11 — FORM LANJUTAN HTML</title>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <legend>DATA PRIBADI</legend>
+            <label for="nama">Nama Anda</label><br>
+            <input type="text" name="nama" id="nama" placeholder="Isi Nama Anda" required><br>
+            <label for="email">Email Anda</label><br>
+            <input type="email" name="email" id="email" placeholder="Isi Email Anda " required><br>
+            <label for="no_hp"> Nomor HandPhone Anda</label><br>
+            <input type="tel" name="no_hp" id="no_hp" minlength="10" maxlength="15" required
+                placeholder="Isi Nomor HandPhone Anda"> <br>
+            <label for="tanggal_lahir">Tanggal Lahir Anda</label><br>
+            <input type="date" name="tanggal_lahir" id="tanggal_lahir" required><br>
+
+        </fieldset>
+        <fieldset>
+            <legend>Informasi Pekerjaan</legend>
+            <label for="Departemen">Departemen</label><br>
+            <select name="Departemen" id="Departemen" required>
+                <option value="">Pilih Departemen</option>
+                <option value="IT">IT</option>
+                <option value="Finance">Finance</option>
+                <option value="HR">HR</option>
+                <option value="HR">Human Resources</option>
+                <option value="Operational">Operational</option>
+            </select><br>
+            <label for="Pendidikan">Pendidikan Terakhir</label><br>
+            <select name="Pendidikan" id="Pendidikan" required><br>
+                <option value="">Pilih Pendidikan Terakhir</option>
+                <option value="SMA/SMK">SMA/SMK</option>
+                <option value="Diploma">Diploma</option>
+                <option value="S1">S1</option>
+                <option value="S2">S2</option>
+            </select>
+        </fieldset><br>
+        <fieldset>
+            <legend> Tentang Anda</legend>
+            <label for="alamat">Alamat Anda</label><br>
+            <textarea name="alamat" id="alamat" placeholder="Isi Alamat Anda " rows="4" cols="20"
+                required></textarea><br>
+            <label for="des_anda">Deskripsi Tentang Anda</label><br>
+            <textarea name="des_anda" id="des_anda" placeholder="Deskripsikan Tentang Anda" rows="4" cols="20"
+                required></textarea>
+        </fieldset>
+        <button type="submit">SUBMIT</button>
+        <button type="reset">RESET</button>
+    </form>
+</body>
+
+</html>
