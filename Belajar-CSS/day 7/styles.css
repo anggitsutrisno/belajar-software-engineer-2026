@@ -1,0 +1,47 @@
+css * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin: 15px 0;
+}
+
+.visible,
+.hidden,
+.scroll,
+.auto {
+    width: 300px;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: antiquewhite;
+    border: 2px solid black;
+}
+
+.visible {
+    overflow: visible;
+}
+
+.hidden {
+    overflow: hidden;
+}
+
+.scroll {
+    overflow: scroll;
+}
+
+.auto {
+    overflow: auto;
+}
+
